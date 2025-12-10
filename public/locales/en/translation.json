@@ -1,0 +1,311 @@
+{
+    "header" : {
+        "line1" : "THE ACADEMY OF PUBLIC ADMINISTRATION",
+        "line2" : "UNDER THE PRESIDENT OF THE KYRGYZ REPUBLIC",
+        "line3" : "named after ZH.ABDRAHMANOV",
+        "line4" : "The Academy",
+        "line5" : "Of Public",
+        "line6" : "Administration",
+        "line7" : "UNDER THE PRESIDENT OF THE KYRGYZ REPUBLIC",
+        "line8" : "named after ZH.ABDRAHMANOV",
+        "avn" : "Enter to AVN",
+        "schedule" : "Schedule",
+        "library" : "Electronic library",
+        "navs" : {
+            "nav1" : "Home",
+            "nav2" : "About the Academy",
+            "nav3" : "Education and Science",
+            "nav4" : "Professional Development",
+            "nav5" : "Applicant-2025!",
+            "nav6" : "News and Announcements",
+            "nav7" : "Contacts"
+        }
+    },
+    "errorPageTitle" : "It look like you're lost ...",
+    "errorBtn" : "Go back home",
+    "announcement" : {
+        "univerTitle" : "University Announcement",
+        "mounth" : "Octoberv",
+        "announ1" : "Guidelines for implementing the Academic Innovation Fund Grant Program",
+        "announ2" : "Student Academic Mobility Program 2024/2025",
+        "announ3" : "Invitation to participate in the Young Researchers Conference"
+    },
+    "AGU": {
+        "title": "About the Academy",
+        "subTitle": "Academy of Public Administration under the President of the Kyrgyz Republic (hereinafter APAKR)",
+        "description1": "It is the only specialized educational institution in Kyrgyzstan for training management personnel for state and local government bodies of the Kyrgyz Republic.",
+        "description2": "APAKR has a high scientific and educational potential and a highly qualified teaching staff, leading domestic and foreign lecturers and experts, and broad opportunities for internships and further studies abroad.",
+        "button": "About the Academy",
+        "stats": {
+          "teachers": "Teachers",
+          "doctors": "Doctors of Science and Professionals",
+          "graduates": "Graduates",
+          "success": "Success in Their Field"
+        }
+      },
+    "quick" : {
+        "sectionTitle": "Quick access",
+        "about": {
+            "title": "About the academy",
+            "charter": "Charter",
+            "mission": "Academy mission",
+            "logo": "Academy logo",
+            "structure": "Structure",
+            "international": "International cooperation"
+        },
+        "study": {
+            "title": "Study",
+            "charter": "Charter",
+            "mission": "Academy mission",
+            "logo": "Academy logo",
+            "structure": "Structure",
+            "international": "International cooperation"
+        }
+    },
+    "navbar" : {
+      "home" : "Home",
+      "forward" : "Forward",
+      "back" : "Back"
+    },
+    "sidebar": {
+      "about": "About the Academy",
+      "charter": "Charter of the Academy",
+      "history": "History of the Academy",
+      "logo": "Academy Logo",
+      "structure": "Structure",
+      "council": "Academic Council",
+      "union": "Trade Union Committee",
+      "qualitySystem": "Education Quality Management System",
+      "journal": "AGUPKR Journal",
+      "budget": "Budget Programs and Measures 2019–2021",
+      "professors": "Honorary Professors",
+      "cooperation": "International Cooperation",
+      "integrity": "Academic Integrity",
+      "lawsGeneral": "Regulatory Acts (General)",
+      "lawsInternal": "Regulatory Acts (Internal)",
+      "education": {
+        "index": "Education",
+        "spo": "Secondary Specialized Education (SSE)",
+        "bakalavr": "Bachelor’s Programs",
+        "magistr": "Master’s Programs",
+        "doctor": "Doctorate",
+        "aspirant": "Postgraduate (Aspirantura)",
+        "kafedgmu": "Department of Public Management",
+        "kafedem": "Department of Economic Management",
+        "kafedbp": "Department of Budget and Policy",
+        "anket": "Surveys / Feedback"
+      },
+      "advanced" : {
+  "about" : "About us",
+  "profDevelop" : "Professional development",
+  "employees" : "State order for training of state civil servants and municipal employees"
+}
+    },
+  "aboutAgu": {
+    "title": "Academy of Public Administration under the President of the Kyrgyz Republic (AGUPKR)",
+    "lead": "The Academy of Public Administration under the President of the Kyrgyz Republic (AGUPKR) is the only specialized educational institution in Kyrgyzstan dedicated to training managerial personnel for state bodies and local self-government authorities.",
+    "imageAlt": "Entrance to the Academy of Public Administration building",
+    "paragraphs": [
+      "AGUPKR has a high scientific and educational potential and a teaching staff of top qualifications, featuring leading national and international lecturers and experts, as well as broad opportunities for internships and further study abroad.",
+      "AGUPKR comprises four academic buildings in the administrative center of Bishkek; classrooms equipped with multimedia facilities; modern conference halls with videoconferencing equipment; five computer labs with up-to-date software; a library; a gym; a cafeteria; student dormitory; and a guest house at Lake Issyk-Kul.",
+      "AGUPKR pursues an active policy aimed at fostering and developing youth initiatives. To promote leadership and creative skills among students, a Student Union with themed sectors has been established and regular events, lectures and conferences with political and recognized experts are held.",
+      "Among the Academy’s alumni are many well-known figures in the country: senior managers, members of parliament, heads of enterprises and organizations, and specialists representing Kyrgyzstan’s interests on the international stage."
+    ],
+    "cards": {
+      "left": "AGUPKR possesses high scientific and educational potential and a faculty of the highest qualification, with leading domestic and foreign lecturers and experts, providing wide opportunities for internships and further study abroad.",
+      "right": "AGUPKR includes over 150 teaching staff, among them more than 20 doctors of sciences and professors, and 70 candidates of sciences and associate professors. Our instructors are practitioners with significant management experience, as well as teachers with foreign education and coaching experience."
+    },
+    "mission": {
+      "title": "Academy Mission",
+      "descr1": "The mission of the Academy is to provide government bodies, organizations, and local self-government authorities with highly qualified specialists, as well as to ensure scientific and analytical support for the activities of the President of the Kyrgyz Republic, the State Personnel Service of the Kyrgyz Republic, and other state and local authorities.",
+      "descr2": "AGUPKR represents strong scientific and educational potential with a highly qualified faculty, including leading national and international lecturers and experts, offering wide opportunities for internships and continued studies abroad."
+    },
+    "partners": "Our Partners"
+  },
+  "historyAgu": {
+  "title": "History of the Academy"
+},
+"logo": {
+  "title": "Logo of the Academy of Public Administration under the President of the Kyrgyz Republic",
+  "intro": {
+    "creation": "The logo was designed in May 2015 and officially adopted in November 2015.",
+    "languages": "The logo is presented in three languages: the state language, the official language, and English.",
+    "author": "The logo was created by the working collective of the Academy."
+  },
+  "philosophy": {
+    "title": "Philosophy of the Logo",
+    "text": "The philosophy of the Academy’s logo is based on the principles of Yusuf Balasagyn’s treatise 'Kutadgu Bilig' ('Blessed Knowledge') and is defined as: 'Quality education — the path to just public administration aimed at human development in the Kyrgyz Republic.'"
+  },
+  "form": {
+    "title": "Form and Meaning of the Logo",
+    "shape": "The shape of the logo is a rhombus, symbolizing the material world composed of four elements representing the four cardinal directions. It embodies harmony between human beings and the cosmos. The two triangles forming the rhombus represent Knowledge and Power, which together lead to Supreme Wisdom.",
+    "center": "Inside the rhombus, a line transitions into a Tunduk — the central element of the national emblem of the Kyrgyz Republic, symbolizing national unity and belonging. The shape also resembles a human figure, symbolizing the state's orientation toward personal development as the key resource of the country. The branching lines of the torso represent rebirth and opportunities for human growth within Kyrgyz society."
+  },
+  "colors": {
+    "title": "Color Symbolism",
+    "blue": "Blue represents wisdom and faith. Among Turkic peoples and many others, blue symbolizes eternity and the sky, as well as loyalty, honesty, purity, constancy, kindness, and noble reputation."
+  },
+  "alt": "Logo of the Academy of Public Administration under the President of the Kyrgyz Republic"
+},
+"structure": {
+  "item1": "Rector",
+  "item2": "Academic Council",
+  "item3": "Board of Trustees",
+  "item4": "Vice-Rector for Academic Affairs and Development",
+  "item5": "Higher School of Professional Education",
+  "item6": "Department of Education and Science",
+  "item7": "Vice-Rector for Continuing Education / HSA",
+  "item8": "Advanced Courses in Administration and Management",
+  "item9": "Institute for Public Administration Development Studies",
+  "item10": "National Center for Information Technologies",
+  "item11": "Advisor / Legal Counsel",
+  "item12": "Department of Human Resource Development",
+  "item13": "Department of Regulations, Protocol and External Relations",
+  "item14": "Vice-Rector for Administrative and Economic Affairs",
+  "item15": "Financial and Economic Department",
+  "item16": "Academy Administration Department",
+  "item17": "State Enterprise 'Ak-Tolkun'"
+},
+"coop": {
+  "title": "International Cooperation",
+  "intro": "The Academy of Public Administration under the President of the Kyrgyz Republic actively develops international cooperation in education, science, and innovation to exchange experience, build capacity, and integrate into the global academic community.",
+
+  "directionsTitle": "Main Areas of Cooperation",
+  "item1": "Establishing and developing international relations with foreign educational institutions in the field of public administration and local governance.",
+  "item2": "Participation in international projects, programs, and conferences aimed at improving the quality of education and research capacity.",
+  "item3": "Organizing exchange programs, internships, and professional training for public and municipal employees.",
+  "item4": "Academic mobility of faculty members, staff, and students.",
+  "item5": "Development of international research initiatives and joint scientific activities.",
+  "item6": "Active participation in international associations and networks of public administration academies.",
+  "item7": "Expanding cooperation with universities and research institutions across Europe, Asia, and the CIS.",
+  "item8": "Creating joint educational programs with foreign partners.",
+  "item9": "Development of digital education technologies and implementation of distance learning.",
+  "item10": "Organization of international forums, round tables, and conferences.",
+
+  "partnersTitle": "Partner Organizations",
+  "item11": "Academy of Public Administration under the President of the Republic of Kazakhstan.",
+  "item12": "Russian Presidential Academy of National Economy and Public Administration (RANEPA).",
+  "item13": "Academy of Public Administration under the President of the Republic of Uzbekistan.",
+  "item14": "Academy of Public Administration under the President of the Republic of Tajikistan.",
+  "item15": "Academy of Public Administration of Mongolia.",
+  "item16": "Georgian Institute of Public Affairs (GIPA).",
+  "item17": "Azerbaijan Academy of Public Administration under the President of Azerbaijan.",
+  "item18": "École Nationale d’Administration (ENA, France).",
+  "item19": "Regional Institute of Public Administration (RIPA, India).",
+  "item20": "Central Asian Regional Institute for Civil Service (CARICAD).",
+  "item21": "Kazakhstan Institute of Management, Economics, and Strategic Research (KIMEP).",
+  "item22": "Academy of Public Administration of the Republic of Armenia.",
+  "item23": "Asia-Europe Foundation (ASEF).",
+  "item24": "European Association of Schools and Institutes of Public Administration (EASPA).",
+  "item25": "Asian Association for Public Administration (AAPA).",
+
+  "projectsTitle": "International Projects and Initiatives",
+  "item26": "Student and faculty exchange programs under Erasmus+.",
+  "item27": "Professional development programs for civil servants supported by international organizations.",
+  "item28": "Joint research and publications with foreign universities.",
+  "item29": "Participation in international forums and competitions on public administration.",
+  "item30": "Expert involvement of the Academy in UNDP and World Bank programs.",
+
+  "conclusion": "The Academy’s international cooperation strengthens professional potential, promotes best practices, and enhances the global competitiveness of public servants of the Kyrgyz Republic."
+},
+"lawG": {
+  "title": "General Legal Acts",
+  "item1": "Constitution of the Kyrgyz Republic",
+  "item2": "Law of the Kyrgyz Republic 'On Education'",
+  "item3": "Law of the Kyrgyz Republic 'On the Civil Service'",
+  "item4": "Law of the Kyrgyz Republic 'On Local Self-Government'",
+  "item5": "Law of the Kyrgyz Republic 'On Regulatory Legal Acts'",
+  "item6": "Law of the Kyrgyz Republic 'On Combating Corruption'",
+  "item7": "Law of the Kyrgyz Republic 'On Public Procurement'",
+  "item8": "Law of the Kyrgyz Republic 'On Labor'",
+  "item9": "Law of the Kyrgyz Republic 'On the Status of Civil Servants'",
+  "item10": "Law of the Kyrgyz Republic 'On Personal Data'",
+  "item11": "Law of the Kyrgyz Republic 'On Licensing'",
+  "item12": "Government Decree of the Kyrgyz Republic No. 258 of November 15, 2021",
+  "item13": "National Development Strategy of the Kyrgyz Republic for 2018–2040",
+  "item14": "National Development Program of the Kyrgyz Republic until 2026",
+  "item15": "Concept of Education Development in the Kyrgyz Republic for 2021–2030"
+},
+"contacts" : {
+  "reception_and_departments": "Reception and Departments",
+  "study_reception": "Reception for Academic Affairs and Schedule",
+  "director_coordinator": "Director of VII / Coordinator for Continuing Education",
+  "press_secretary": "Press Secretary",
+  "hr_department": "Human Resources Development Department",
+  "youth_protocol_department": "Youth, Protocol and External Relations Department",
+  "phone": "Phone",
+  "email": "E-mail"
+},
+"advanced" : {
+  "about": "On July 31, 1996, by the order of the President of the Kyrgyz Republic 'On the organization based on the Bishkek International School of Management and Business', the training and retraining of civil servants under the Master's in Public Administration program began, created within the framework of the UNDP project 'Management Development in Kyrgyzstan'. On January 19, 1998, by Presidential Decree No. 19, a unified educational and methodological complex for training and retraining personnel was established on the basis of AUPKR. According to the Government Resolution No. 35 dated January 26, 2004, Centers for Professional Development and Retraining of State and Municipal Employees were established in Bishkek and Osh. According to Presidential Decree No. 206 dated September 26, 2012, ... the Institute of Continuing Education for State and Municipal Employees was created, which in 2015 (Decree No. 188) was renamed into the Higher Courses of Administration and Management (VKAU). Currently, the Higher School of Administration (VShA) is responsible for training, retraining, and professional development, consisting of VKAU, the Institute for Public Administration Research and Development, and the National Center for Information Technologies. To date, about 28,000 civil and municipal servants have completed various trainings. Trainings are regularly conducted based on state orders and in cooperation with foreign partners (GIZ, EC, OSCE, JDS, JICE, Peace Nexus, RANEPA).",
+  "title": "Activities",
+  "link1": "Activities for 2022",
+  "link2": "Digitalization Action Plan",
+  "link3": "Digitalization Event Plan",
+  "item1": "1.3.1. Constitution of the Kyrgyz Republic",
+  "item2": "1.3.2. Constitutional Law on the Cabinet of Ministers",
+  "item3": "1.3.3. Law of the Kyrgyz Republic on Civil and Municipal Service",
+  "item4": "1.3.4. On Local State Administration and Local Self-Government Bodies",
+  "item5": "1.3.5. Charter of the Academy of Public Administration under the President of the Kyrgyz Republic named after Jusup Abdrakhmanov",
+  "item6": "1.3.6. Regulation on the procedure for probation in the system of civil and municipal service",
+  "item7": "1.3.7. Regulation on the procedure for attestation of civil and municipal servants of the Kyrgyz Republic",
+  "item8": "1.3.8. Regulation of the Cabinet of Ministers of the Kyrgyz Republic",
+  "item9": "1.3.9. Resolution of the Cabinet of Ministers of the Kyrgyz Republic 'On the issues of training civil and municipal servants of the Kyrgyz Republic'",
+  "item10": "1.3.10. Regulation on the procedure for training civil and municipal servants of the Kyrgyz Republic",
+  "item11": "1.3.11. Regulation on the state order for training civil and municipal servants of the Kyrgyz Republic",
+  "item12": "1.3.12. Consortium of universities",
+  "stepper": {
+    "title": "Professional Development Cycle",
+    "subtitle": "The learner development cycle consists in  of 10 sequential steps",
+    "item1_title": "Learner Registration",
+    "item1_subtitle": "Online registration or official request from an organization. Submission of the list of employees.",
+    "item2_title": "Instructor Selection",
+    "item2_subtitle": "The APA commission selects instructors based on qualification criteria.",
+    "item3_title": "Program Adaptation",
+    "item3_subtitle": "The selected instructor adapts the program considering the specifics of future learners.",
+    "item4_title": "Training Delivery",
+    "item4_subtitle": "Conducting sessions, ongoing assessment, and final evaluation of knowledge and skills.",
+    "item5_title": "Issuance of Certificates",
+    "item5_subtitle": "Preparation, production, and award of ranked Academy certificates.",
+    "item6_title": "Budget Formation",
+    "item6_subtitle": "Development and approval of the training program budget. Signing of the service contract.",
+    "item7_title": "Training Schedule",
+    "item7_subtitle": "Development and approval of the training schedule and timeline.",
+    "item8_title": "Training Start",
+    "item8_subtitle": "Formation of the learner group and start of the educational process.",
+    "item9_title": "Learner Survey",
+    "item9_subtitle": "Evaluation of the quality of training through learner surveys.",
+    "item10_title": "Reporting and Analysis",
+    "item10_subtitle": "Instructors submit reports. The Academy analyzes training quality."
+  }
+},
+"admission.title": "INFORMATION FOR APPLICANTS TO THE MASTER’S PROGRAM 2025",
+"admission.subtitle": "The Academy of Public Administration under the President of the Kyrgyz Republic (hereinafter APAKR) is the only specialized educational institution in the Kyrgyz Republic in the field of training managerial personnel for state bodies and local self-government bodies of the Kyrgyz Republic.",
+"admission.blockTitle": "APPLICANT – 2025!",
+"admission.desc": "The Academy of Public Administration under the President of the Kyrgyz Republic named after Jusup Abdrakhmanov (APAKR) announces admission for the contract-based master’s degree program in the following direction and profiles of full-time study (2 years, contract 56,000 – 66,000 KGS):",
+"admission.direction": "DIRECTION: 580900 “Public and Municipal Administration”",
+"admission.profilesTitle": "Profiles:",
+"admission.profile1": "Public and municipal administration and women's leadership",
+"admission.profile2": "Public and municipal administration and women's leadership",
+"admission.profile3": "Public and municipal administration and women's leadership",
+"admission.profile4": "Public and municipal administration and women's leadership",
+"admission.profile5": "Public and municipal administration and women's leadership",
+"admission.note": "If the direction/specialty of higher professional education does not correspond to the field of study, the Academy offers bridging courses on a paid basis in accordance with the Resolution of the Government of the Kyrgyz Republic “On the established two-level structure of higher professional education in the Kyrgyz Republic” No. 496 of 23.08.2011 (as amended by Government Resolutions No. 472 of 04.07.2012, No. 405 of 22.07.2014, No. 323 of 16.07.2018, No. 718 of 30.12.2019).",
+"admission.requirementsTitle": "For admission to the master’s degree:",
+"admission.req1": "Passport (copy);",
+"admission.req2": "Original diploma of higher education with the academic degree of “bachelor” or diploma of higher education with the qualification of “specialist” in the corresponding field or specialty;",
+"admission.req3": "Resume;",
+"admission.req4": "Referral from the place of work (for budget-funded applicants);",
+"admission.req5": "Copy of the employment record book;",
+"admission.req6": "Certificate from the place of work indicating the category according to the Register of state civil and municipal servants (for budget-funded applicants);",
+"admission.req7": "Receipt for payment of the admission fee — 1500 KGS (copy);",
+"admission.req8": "Receipt for payment of 50% of the annual tuition fee (annual contract: 56,000 – 66,000 KGS).",
+"admission.finalNote": "Publication of results and enrollment. Lists of applicants recommended for enrollment are posted on the information board and on the Academy’s website:",
+"news": {
+  "announcement": "University Announcements",
+  "pinned": "Pinned Announcements",
+  "news": "News",
+  "events": "Events",
+  "evnnew": "Events & News"
+}
+}
