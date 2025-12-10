@@ -1,8 +1,10 @@
 const Footer = () => {
   return (
     <>
-      <div className="w-screen h-96 bg-sinii py-10">
-        <div className="w-11/12 mx-auto h-full"></div>
+      <div>
+        <div className="w-11/12 mx-auto h-full">
+          <h1>Footer</h1>
+        </div>
       </div>
     </>
   );
